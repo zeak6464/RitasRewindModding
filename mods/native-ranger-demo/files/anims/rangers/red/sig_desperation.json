@@ -1,0 +1,177 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/desperation_01",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 117.0,
+						"y": 139.0,
+						"w": 35.0,
+						"h": 50.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/desperation_02",
+			"duration": 4.0,
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 117.0,
+						"y": 139.0,
+						"w": 35.0,
+						"h": 50.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/desperation_03",
+			"duration": 4.0,
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 117.0,
+						"y": 139.0,
+						"w": 35.0,
+						"h": 50.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/desperation_04",
+			"duration": 4.0,
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 117.0,
+						"y": 139.0,
+						"w": 35.0,
+						"h": 50.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/desperation_05",
+			"duration": 4.0,
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 117.0,
+						"y": 139.0,
+						"w": 35.0,
+						"h": 50.0
+					}
+				}
+			],
+			"tags": [
+				{
+					"name": "attack",
+					"start": 0,
+					"end": 0
+				}
+			],
+			"anchors": []
+		},
+		{
+			"sprite": "rangers/signal/desperation_06",
+			"duration": 4.0,
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 117.0,
+						"y": 139.0,
+						"w": 35.0,
+						"h": 50.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/desperation_07",
+			"duration": 4.0,
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 117.0,
+						"y": 139.0,
+						"w": 35.0,
+						"h": 50.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/desperation_08",
+			"duration": 4.0,
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 117.0,
+						"y": 139.0,
+						"w": 35.0,
+						"h": 50.0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_desperation",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 0.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 32.0
+	}
+}

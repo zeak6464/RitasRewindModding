@@ -1,0 +1,169 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/grab_punch_02",
+			"duration": 1.0,
+			"tags": [],
+			"anchors": [
+				{
+					"name": "grab",
+					"show": true,
+					"start": 0,
+					"end": 0,
+					"pixel": {
+						"x": 158.0,
+						"y": 142.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 0,
+					"region": {
+						"x": 123.0,
+						"y": 139.0,
+						"w": 15.0,
+						"h": 30.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/grab_punch_03",
+			"duration": 1.0,
+			"tags": [],
+			"anchors": [
+				{
+					"name": "grab",
+					"show": true,
+					"start": 0,
+					"end": 0,
+					"pixel": {
+						"x": 158.0,
+						"y": 142.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 0,
+					"region": {
+						"x": 123.0,
+						"y": 139.0,
+						"w": 15.0,
+						"h": 30.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/grab_punch_04",
+			"duration": 2.0,
+			"tags": [],
+			"anchors": [
+				{
+					"name": "grab",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"pixel": {
+						"x": 163.0,
+						"y": 142.0
+					}
+				},
+				{
+					"name": "charged",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"pixel": {
+						"x": 166.0,
+						"y": 145.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 130.0,
+						"y": 140.0,
+						"w": 15.0,
+						"h": 30.0
+					}
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 144.0,
+						"y": 139.0,
+						"w": 24.0,
+						"h": 9.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/grab_punch_05",
+			"duration": 2.0,
+			"tags": [],
+			"anchors": [
+				{
+					"name": "grab",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"pixel": {
+						"x": 166.0,
+						"y": 146.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 133.0,
+						"y": 140.0,
+						"w": 15.0,
+						"h": 30.0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_grab_punch",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 6
+	}
+}

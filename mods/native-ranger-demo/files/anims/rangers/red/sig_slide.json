@@ -1,0 +1,64 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/slide_01",
+			"duration": 8.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 7,
+					"region": {
+						"x": 118,
+						"y": 138,
+						"w": 19,
+						"h": 50
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/slide_02",
+			"duration": 1.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 0,
+					"region": {
+						"x": 118,
+						"y": 138,
+						"w": 19,
+						"h": 50
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_slide",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 9.0,
+		"end_action": 1.0
+	}
+}

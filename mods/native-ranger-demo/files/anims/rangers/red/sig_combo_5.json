@@ -1,0 +1,178 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/combo_5_01",
+			"duration": 3.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 126.0,
+						"y": 131.0,
+						"w": 20.0,
+						"h": 55.0
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/combo_5_02",
+			"duration": 3.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 132.0,
+						"y": 127.0,
+						"w": 20.0,
+						"h": 55.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/combo_5_03",
+			"duration": 3.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 133.0,
+						"y": 126.0,
+						"w": 20.0,
+						"h": 60.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/combo_5_04",
+			"duration": 3.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 126.0,
+						"y": 131.0,
+						"w": 20.0,
+						"h": 55.0
+					}
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 89.0,
+						"y": 143.0,
+						"w": 46.0,
+						"h": 19.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/combo_5_05",
+			"duration": 3.0,
+			"tags": [],
+			"anchors": [
+				{
+					"name": "charged",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"pixel": {
+						"x": 204.0,
+						"y": 166.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 139.0,
+						"y": 141.0,
+						"w": 20.0,
+						"h": 42.0
+					}
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 159.0,
+						"y": 164.0,
+						"w": 45.0,
+						"h": 11.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/combo_5_06",
+			"duration": 3.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 133.0,
+						"y": 142.0,
+						"w": 20.0,
+						"h": 45.0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_combo_5",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 18.0
+	}
+}

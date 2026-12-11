@@ -1,0 +1,211 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/dive_attack_01",
+			"duration": 3,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 120.0,
+						"y": 131.0,
+						"w": 20.0,
+						"h": 55.0
+					}
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 135.0,
+						"y": 154.0,
+						"w": 27.0,
+						"h": 27.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/dive_attack_02",
+			"duration": 3,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 120.0,
+						"y": 131.0,
+						"w": 20.0,
+						"h": 55.0
+					}
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 135.0,
+						"y": 154.0,
+						"w": 27.0,
+						"h": 27.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/dive_attack_03",
+			"duration": 3,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 120.0,
+						"y": 131.0,
+						"w": 18.0,
+						"h": 41.0
+					}
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 135.0,
+						"y": 154.0,
+						"w": 27.0,
+						"h": 27.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/dive_attack_04",
+			"duration": 4.0,
+			"tags": [
+				{
+					"name": "fall",
+					"start": 0.0,
+					"end": 0.0
+				}
+			],
+			"anchors": [
+				{
+					"name": "charged",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"pixel": {
+						"x": 159.0,
+						"y": 178.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 115.0,
+						"y": 131.0,
+						"w": 20.0,
+						"h": 35.0
+					}
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 135.0,
+						"y": 154.0,
+						"w": 27.0,
+						"h": 27.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/dive_attack_05",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [
+				{
+					"name": "charged",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"pixel": {
+						"x": 159.0,
+						"y": 178.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 115.0,
+						"y": 131.0,
+						"w": 20.0,
+						"h": 35.0
+					}
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 135.0,
+						"y": 154.0,
+						"w": 27.0,
+						"h": 27.0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_dive_attack",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 17
+	}
+}

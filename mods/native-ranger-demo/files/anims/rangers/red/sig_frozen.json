@@ -1,0 +1,35 @@
+{
+	"sprites": [
+		{
+			"sprite": "fx/bosses/woe/frozen_ranger_red",
+			"duration": 1.0
+		},
+		{
+			"sprite": "fx/bosses/woe/frozen_ranger_red_2",
+			"duration": 8
+		},
+		{
+			"sprite": "fx/bosses/woe/frozen_ranger_red_3",
+			"duration": 6.0
+		}
+	],
+	"meta": {
+		"name": "sig_frozen",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 0.0
+		},
+		"origin": {
+			"x": 67.0,
+			"y": 113.0
+		},
+		"total_frames": 15
+	}
+}

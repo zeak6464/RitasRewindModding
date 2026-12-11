@@ -1,0 +1,145 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/runningkick_00",
+			"duration": 2
+		},
+		{
+			"sprite": "rangers/signal/runningkick_01",
+			"duration": 2,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 115.0,
+						"y": 128.0,
+						"w": 18.0,
+						"h": 59.0
+					}
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 127.0,
+						"y": 149.0,
+						"w": 38.0,
+						"h": 29.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/runningkick_02",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [
+				{
+					"name": "charged",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"pixel": {
+						"x": 169.0,
+						"y": 155.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 111.0,
+						"y": 128.0,
+						"w": 16.0,
+						"h": 50.0
+					}
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 127.0,
+						"y": 149.0,
+						"w": 38.0,
+						"h": 29.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/runningkick_03",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [
+				{
+					"name": "charged",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"pixel": {
+						"x": 169.0,
+						"y": 155.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 111.0,
+						"y": 128.0,
+						"w": 16.0,
+						"h": 50.0
+					}
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 127.0,
+						"y": 149.0,
+						"w": 38.0,
+						"h": 29.0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_runningkick",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 12
+	}
+}

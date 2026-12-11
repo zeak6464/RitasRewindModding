@@ -1,0 +1,4 @@
+pillow
+pefile
+capstone
+lz4

@@ -1,0 +1,128 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/grab_punch_07",
+			"duration": 2.0,
+			"tags": [],
+			"anchors": [
+				{
+					"name": "charged",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"pixel": {
+						"x": 158.0,
+						"y": 142.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 130.0,
+						"y": 140.0,
+						"w": 15.0,
+						"h": 30.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/grab_punch_08",
+			"duration": 2.0,
+			"tags": [],
+			"anchors": [
+				{
+					"name": "charged",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"pixel": {
+						"x": 158.0,
+						"y": 142.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 144.0,
+						"y": 151.0,
+						"w": 16.0,
+						"h": 16.0
+					}
+				},
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 132.0,
+						"y": 141.0,
+						"w": 15.0,
+						"h": 30.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/grab_punch_09",
+			"duration": 2,
+			"tags": [],
+			"anchors": [
+				{
+					"name": "charged",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"pixel": {
+						"x": 158.0,
+						"y": 142.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 129.0,
+						"y": 142.0,
+						"w": 15.0,
+						"h": 30.0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_grab_kick",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 6
+	}
+}

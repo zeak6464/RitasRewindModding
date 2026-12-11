@@ -1,0 +1,208 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/throw_01",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [
+				{
+					"start": 0,
+					"end": 3,
+					"pixel": {
+						"x": 112.0,
+						"y": 144.0
+					},
+					"show": true,
+					"name": "grab"
+				}
+			],
+			"regions": [
+				{
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 115.0,
+						"y": 130.0,
+						"w": 15.0,
+						"h": 50.0
+					},
+					"name": "body",
+					"show": true
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/throw_02",
+			"duration": 4.0,
+			"tags": [
+				{
+					"name": "sound(sfx_player_toss)",
+					"start": 0.0,
+					"end": 0.0
+				}
+			],
+			"anchors": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"pixel": {
+						"x": 102.0,
+						"y": 149.0
+					},
+					"name": "grab"
+				}
+			],
+			"regions": [
+				{
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 115.0,
+						"y": 130.0,
+						"w": 15.0,
+						"h": 50.0
+					},
+					"name": "body",
+					"show": true
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/throw_03",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [
+				{
+					"start": 0,
+					"end": 3,
+					"pixel": {
+						"x": 108.0,
+						"y": 124.0
+					},
+					"name": "grab",
+					"show": true
+				}
+			],
+			"regions": [
+				{
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 115.0,
+						"y": 130.0,
+						"w": 15.0,
+						"h": 50.0
+					},
+					"name": "body",
+					"show": true
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/throw_04",
+			"duration": 5.0,
+			"tags": [
+				{
+					"start": 0.0,
+					"end": 0.0,
+					"name": "throw"
+				}
+			],
+			"anchors": [],
+			"regions": [
+				{
+					"start": 0,
+					"end": 4,
+					"region": {
+						"x": 140.0,
+						"y": 139.0,
+						"w": 15.0,
+						"h": 50.0
+					},
+					"name": "body",
+					"show": true
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/throw_05",
+			"duration": 5.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 4,
+					"region": {
+						"x": 142.0,
+						"y": 139.0,
+						"w": 15.0,
+						"h": 50.0
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/throw_06",
+			"duration": 5.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 4,
+					"region": {
+						"x": 140.0,
+						"y": 139.0,
+						"w": 15.0,
+						"h": 50.0
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/throw_07",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 130.0,
+						"y": 134.0,
+						"w": 15.0,
+						"h": 50.0
+					},
+					"name": "body"
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_throw",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 31.0
+	}
+}

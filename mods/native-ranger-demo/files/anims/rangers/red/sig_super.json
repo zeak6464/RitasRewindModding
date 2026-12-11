@@ -1,0 +1,192 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/super_01",
+			"duration": 5.0
+		},
+		{
+			"sprite": "rangers/signal/super_02",
+			"duration": 8.0
+		},
+		{
+			"sprite": "rangers/signal/super_03",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_04",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_05",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_06",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_07",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_08",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_09",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_10",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_11",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_12",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_13",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_14",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_15",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_16",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_17",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_18",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_19",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_20",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_21",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_22",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_23",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_24",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_25",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_26",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_27",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_28",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_29",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_30",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_31",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_32",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_33",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_34",
+			"duration": 3.0,
+			"tags": [
+				{
+					"name": "aoe_floor(100)",
+					"start": 0,
+					"end": 0
+				}
+			],
+			"anchors": [],
+			"regions": []
+		},
+		{
+			"sprite": "rangers/signal/super_35",
+			"duration": 3.0
+		},
+		{
+			"sprite": "rangers/signal/super_36",
+			"duration": 8.0
+		},
+		{
+			"sprite": "rangers/signal/super_37",
+			"duration": 5.0
+		},
+		{
+			"sprite": "rangers/signal/super_38",
+			"duration": 5.0
+		},
+		{
+			"sprite": "rangers/signal/super_39",
+			"duration": 5.0
+		},
+		{
+			"sprite": "rangers/signal/super_40",
+			"duration": 5.0
+		}
+	],
+	"meta": {
+		"name": "sig_super",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 139.0,
+			"y": 207.0
+		},
+		"total_frames": 140.0
+	}
+}

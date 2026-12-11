@@ -1,0 +1,123 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/jump_01",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0.0,
+					"end": 3.0,
+					"region": {
+						"x": 117,
+						"y": 106,
+						"w": 20,
+						"h": 58
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/jump_02",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"start": 0.0,
+					"end": 3.0,
+					"region": {
+						"x": 117,
+						"y": 117,
+						"w": 20,
+						"h": 58
+					},
+					"name": "body",
+					"show": true
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/jump_03",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0.0,
+					"end": 3.0,
+					"region": {
+						"x": 117,
+						"y": 121,
+						"w": 20,
+						"h": 58
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/jump_04",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0.0,
+					"end": 3.0,
+					"region": {
+						"x": 117,
+						"y": 123,
+						"w": 20,
+						"h": 58
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/jump_05",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0.0,
+					"end": 3.0,
+					"region": {
+						"x": 117,
+						"y": 123,
+						"w": 20,
+						"h": 58
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_jump",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 20.0
+	}
+}

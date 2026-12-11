@@ -1,0 +1,4699 @@
+{
+	"cutscene": "cs_ep1_rooftop_0",
+	"background": [
+		{
+			"parallax": 0.0,
+			"sprites": [
+				"backgrounds/background_episode1b_04b",
+				"backgrounds/background_episode1b_04d"
+			],
+			"motion": {}
+		},
+		{
+			"parallax": 0.0,
+			"sprites": [
+				"backgrounds/background_episode1b_04a",
+				"backgrounds/background_episode1b_04c"
+			],
+			"motion": {}
+		},
+		{
+			"parallax": 0.1,
+			"motion": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"sprites": [
+				"backgrounds/background_episode1b_00",
+				"backgrounds/background_episode1b_00",
+				"backgrounds/background_episode1b_00",
+				"backgrounds/background_episode1b_00",
+				"backgrounds/background_episode1b_00",
+				"backgrounds/background_episode1b_00",
+				"backgrounds/background_episode1b_00"
+			]
+		},
+		{
+			"parallax": 0.2,
+			"motion": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"sprites": [
+				"backgrounds/background_episode1b_03",
+				"backgrounds/background_episode1b_03",
+				"backgrounds/background_episode1b_03",
+				"backgrounds/background_episode1b_03",
+				"backgrounds/background_episode1b_03",
+				"backgrounds/background_episode1b_03",
+				"backgrounds/background_episode1b_03",
+				"backgrounds/background_episode1b_03",
+				"backgrounds/background_episode1b_03"
+			]
+		},
+		{
+			"parallax": 0.3,
+			"motion": {
+				"x": 0.0,
+				"y": 0.0
+			},
+			"sprites": [
+				"backgrounds/background_episode1b_02",
+				"backgrounds/background_episode1b_02",
+				"backgrounds/background_episode1b_02",
+				"backgrounds/background_episode1b_02",
+				"backgrounds/background_episode1b_02",
+				"backgrounds/background_episode1b_02",
+				"backgrounds/background_episode1b_02",
+				"backgrounds/background_episode1b_02",
+				"backgrounds/background_episode1b_02"
+			]
+		},
+		{
+			"parallax": 0.5,
+			"motion": {
+				"x": -0.1,
+				"y": 0.0
+			},
+			"sprites": [
+				"backgrounds/background_episode1b_01",
+				"backgrounds/background_episode1b_01",
+				"backgrounds/background_episode1b_01",
+				"backgrounds/background_episode1b_01",
+				"backgrounds/background_episode1b_01",
+				"backgrounds/background_episode1b_01",
+				"backgrounds/background_episode1b_01",
+				"backgrounds/background_episode1b_01",
+				"backgrounds/background_episode1b_01"
+			]
+		}
+	],
+	"world_collision": [
+		{
+			"x": 162.0,
+			"y": 173.0
+		},
+		{
+			"x": 513.0,
+			"y": 173.0
+		},
+		{
+			"x": 488.0,
+			"y": 198.0
+		},
+		{
+			"x": 585.0,
+			"y": 199.0
+		},
+		{
+			"x": 606.0,
+			"y": 178.0
+		},
+		{
+			"x": 826.0,
+			"y": 179.0
+		},
+		{
+			"x": 843.0,
+			"y": 162.0
+		},
+		{
+			"x": 1073.0,
+			"y": 152.0
+		},
+		{
+			"x": 1541.0,
+			"y": 153.0
+		},
+		{
+			"x": 1529.0,
+			"y": 165.0
+		},
+		{
+			"x": 1688.0,
+			"y": 165.0
+		},
+		{
+			"x": 1772.0,
+			"y": 81.0
+		},
+		{
+			"x": 2501.0,
+			"y": 81.0
+		},
+		{
+			"x": 2573.0,
+			"y": 153.0
+		},
+		{
+			"x": 2826.0,
+			"y": 143.0
+		},
+		{
+			"x": 3101.0,
+			"y": 141.0
+		},
+		{
+			"x": 3207.0,
+			"y": 155.0
+		},
+		{
+			"x": 3599.0,
+			"y": 156.0
+		},
+		{
+			"x": 3689.0,
+			"y": 104.0
+		},
+		{
+			"x": 4296.0,
+			"y": 104.0
+		},
+		{
+			"x": 4321.0,
+			"y": 129.0
+		},
+		{
+			"x": 4444.0,
+			"y": 130.0
+		},
+		{
+			"x": 4801.0,
+			"y": 128.0
+		},
+		{
+			"x": 4946.0,
+			"y": 157.0
+		},
+		{
+			"x": 6024.0,
+			"y": 155.0
+		},
+		{
+			"x": 6073.0,
+			"y": 95.0
+		},
+		{
+			"x": 6617.0,
+			"y": 94.0
+		},
+		{
+			"x": 6718.0,
+			"y": 195.0
+		},
+		{
+			"x": 6718.0,
+			"y": 269.0
+		},
+		{
+			"x": 4477.0,
+			"y": 269.0
+		},
+		{
+			"x": 4441.0,
+			"y": 233.0
+		},
+		{
+			"x": 3806.0,
+			"y": 232.0
+		},
+		{
+			"x": 3794.0,
+			"y": 220.0
+		},
+		{
+			"x": 3659.0,
+			"y": 220.0
+		},
+		{
+			"x": 3638.0,
+			"y": 246.0
+		},
+		{
+			"x": 3202.0,
+			"y": 249.0
+		},
+		{
+			"x": 3183.0,
+			"y": 268.0
+		},
+		{
+			"x": 1902.0,
+			"y": 268.0
+		},
+		{
+			"x": 444.0,
+			"y": 270.0
+		},
+		{
+			"x": 385.0,
+			"y": 330.0
+		},
+		{
+			"x": 55.0,
+			"y": 330.0
+		},
+		{
+			"x": 66.0,
+			"y": 269.0
+		}
+	],
+	"world_holes": [
+		{
+			"draw_preview": true,
+			"p1": {
+				"x": 2645.666748,
+				"y": 80.333336
+			},
+			"p2": {
+				"x": 2739.0,
+				"y": 80.0
+			},
+			"p3": {
+				"x": 2869.0,
+				"y": 211.0
+			},
+			"p4": {
+				"x": 2778.0,
+				"y": 211.0
+			}
+		},
+		{
+			"p1": {
+				"x": 2508.0,
+				"y": 80.333336
+			},
+			"p2": {
+				"x": 2646.0,
+				"y": 80.666672
+			},
+			"p3": {
+				"x": 2707.666748,
+				"y": 142.666672
+			},
+			"p4": {
+				"x": 2571.333252,
+				"y": 142.333344
+			},
+			"draw_preview": true
+		},
+		{
+			"p1": {
+				"x": 2110.0,
+				"y": 211.333344
+			},
+			"p2": {
+				"x": 2246.333252,
+				"y": 211.333344
+			},
+			"p3": {
+				"x": 2307.333252,
+				"y": 271.666687
+			},
+			"p4": {
+				"x": 2051.333252,
+				"y": 270.333344
+			},
+			"draw_preview": true
+		},
+		{
+			"p1": {
+				"x": 3101.5,
+				"y": 141.25
+			},
+			"p2": {
+				"x": 3206.5,
+				"y": 154.25
+			},
+			"p3": {
+				"x": 3250.333252,
+				"y": 197.333344
+			},
+			"p4": {
+				"x": 3159.333252,
+				"y": 197.0
+			},
+			"draw_preview": true
+		},
+		{
+			"p1": {
+				"x": 4933.666504,
+				"y": 241.333344
+			},
+			"p2": {
+				"x": 5015.0,
+				"y": 241.0
+			},
+			"p3": {
+				"x": 5040.333496,
+				"y": 266.666687
+			},
+			"p4": {
+				"x": 4958.0,
+				"y": 266.0
+			},
+			"draw_preview": true,
+			"isometric": true,
+			"flip": true
+		},
+		{
+			"p1": {
+				"x": 4826.0,
+				"y": 132.0
+			},
+			"p2": {
+				"x": 4904.0,
+				"y": 132.0
+			},
+			"p3": {
+				"x": 4956.666504,
+				"y": 184.333344
+			},
+			"p4": {
+				"x": 4878.0,
+				"y": 184.0
+			},
+			"draw_preview": true,
+			"isometric": true,
+			"flip": true
+		},
+		{
+			"p1": {
+				"x": 5418.333496,
+				"y": 216.666672
+			},
+			"p2": {
+				"x": 5674.0,
+				"y": 216.0
+			},
+			"p3": {
+				"x": 5726.333496,
+				"y": 268.0
+			},
+			"p4": {
+				"x": 5470.0,
+				"y": 268.0
+			},
+			"draw_preview": true,
+			"isometric": true,
+			"flip": true
+		},
+		{
+			"p1": {
+				"x": 5983.666504,
+				"y": 100.333336
+			},
+			"p2": {
+				"x": 6061.333496,
+				"y": 96.666672
+			},
+			"p3": {
+				"x": 6183.0,
+				"y": 219.333344
+			},
+			"p4": {
+				"x": 6106.666504,
+				"y": 222.0
+			},
+			"draw_preview": true
+		},
+		{
+			"p1": {
+				"x": 4395.0,
+				"y": 180.0
+			},
+			"p2": {
+				"x": 4476.0,
+				"y": 180.0
+			},
+			"p3": {
+				"x": 4561.333496,
+				"y": 265.0
+			},
+			"p4": {
+				"x": 4480.0,
+				"y": 265.0
+			},
+			"draw_preview": true,
+			"isometric": true,
+			"flip": true
+		},
+		{
+			"p1": {
+				"x": 3595.333252,
+				"y": 152.0
+			},
+			"p2": {
+				"x": 3673.666748,
+				"y": 109.333336
+			},
+			"p3": {
+				"x": 3730.666748,
+				"y": 167.666672
+			},
+			"p4": {
+				"x": 3615.333252,
+				"y": 171.0
+			},
+			"draw_preview": true
+		},
+		{
+			"p1": {
+				"x": 969.0,
+				"y": 141.333344
+			},
+			"p2": {
+				"x": 1081.0,
+				"y": 141.0
+			},
+			"p3": {
+				"x": 1008.666687,
+				"y": 214.333344
+			},
+			"p4": {
+				"x": 896.0,
+				"y": 214.0
+			},
+			"draw_preview": true,
+			"isometric": true
+		}
+	],
+	"waves": [
+		{
+			"trigger": {
+				"x": 556.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"script": "cutscene(cs_ep1_rooftop_1)",
+					"enemies": []
+				},
+				{
+					"enemies": [
+						{
+							"enemy_type": "Tenga",
+							"spawn_method": 3.0,
+							"x": 754.0,
+							"y": 0.0,
+							"z": 86.0,
+							"action_sequence": [],
+							"spawn_state": 11.0,
+							"activation_behavior": 1.0,
+							"hflip": true,
+							"activation_vx": -1.0,
+							"activation_vy": 11.7,
+							"activation_vz": 3.2
+						},
+						{
+							"x": 692.0,
+							"y": 0.0,
+							"z": 236.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 3.0,
+							"spawn_state": 10.0,
+							"activation_behavior": 0.0
+						}
+					]
+				},
+				{
+					"enemies": [
+						{
+							"x": 610.0,
+							"y": 0.0,
+							"z": 216.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 3.0,
+							"spawn_state": 10.0,
+							"activation_behavior": 0.0
+						},
+						{
+							"x": 675.0,
+							"y": 0.0,
+							"z": 247.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 3.0,
+							"spawn_state": 10.0,
+							"activation_behavior": 0.0
+						},
+						{
+							"x": 738.0,
+							"y": 0.0,
+							"z": 220.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 3.0,
+							"spawn_state": 10.0,
+							"activation_behavior": 0.0
+						}
+					]
+				}
+			]
+		},
+		{
+			"trigger": {
+				"x": 742.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"broadcast_event": "",
+					"enemies": [
+						{
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 7.0,
+							"x": 1074.0,
+							"y": 0.0,
+							"z": 189.0,
+							"action_sequence": [],
+							"spawn_state": 0.0,
+							"activation_behavior": 0.0,
+							"vx": -7.5,
+							"vy": 10.5,
+							"vz": 0.0,
+							"hflip": true
+						},
+						{
+							"x": 1019.0,
+							"y": 0.0,
+							"z": 260.0,
+							"action_sequence": [],
+							"spawn_method": 7.0,
+							"spawn_state": 0.0,
+							"activation_behavior": 0.0,
+							"vx": -7.6,
+							"vy": 10.0,
+							"vz": -0.3,
+							"hflip": true
+						},
+						{
+							"x": 1050.0,
+							"y": 0.0,
+							"z": 228.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 160.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								},
+								{
+									"action": 3.0,
+									"duration": 60.0,
+									"position": {
+										"x": 855.0,
+										"y": 0.0,
+										"z": 212.0
+									},
+									"velocity": {
+										"x": -8.4,
+										"y": 6.9,
+										"z": -0.4
+									}
+								}
+							],
+							"carrying": 1.0,
+							"hflip": true,
+							"minimum_players": 2.0
+						}
+					]
+				},
+				{
+					"enemies": [
+						{
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 7.0,
+							"x": 470.0,
+							"y": 122.0,
+							"z": 231.0,
+							"action_sequence": [],
+							"vx": 4.8,
+							"vy": 4.0,
+							"vz": -1.1
+						},
+						{
+							"x": 815.0,
+							"y": 9.0,
+							"z": 170.0,
+							"action_sequence": [],
+							"spawn_method": 4.0,
+							"hflip": true,
+							"vx": -0.5,
+							"vy": 12.0,
+							"vz": 0.7,
+							"enemy_type": "Putty (Big Fist)"
+						},
+						{
+							"x": 1037.0,
+							"y": 0.0,
+							"z": 234.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 60.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								},
+								{
+									"action": 3.0,
+									"duration": 60.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": -7.0,
+										"y": 9.0,
+										"z": -0.3
+									}
+								}
+							],
+							"minimum_players": 2.0
+						}
+					]
+				}
+			]
+		},
+		{
+			"trigger": {
+				"x": 1066.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"broadcast_event": "",
+					"enemies": [
+						{
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 3.0,
+							"x": 1420.0,
+							"y": 0.0,
+							"z": 260.0,
+							"action_sequence": [],
+							"spawn_state": 1.0,
+							"activation_behavior": 0.0,
+							"hflip": true,
+							"minimum_players": 2.0
+						},
+						{
+							"x": 1164.0,
+							"y": 0.0,
+							"z": 245.0,
+							"action_sequence": [],
+							"spawn_method": 3.0,
+							"spawn_state": 1.0,
+							"activation_behavior": 0.0
+						},
+						{
+							"x": 1516.0,
+							"y": 0.0,
+							"z": 165.0,
+							"action_sequence": [],
+							"spawn_method": 3.0,
+							"spawn_state": 0.0,
+							"activation_behavior": 2.0,
+							"activation_vx": -4.5,
+							"activation_vy": 10.0,
+							"activation_vz": 0.3,
+							"hflip": true,
+							"minimum_players": 2.0
+						},
+						{
+							"x": 1488.0,
+							"y": 0.0,
+							"z": 250.0,
+							"action_sequence": [],
+							"hflip": true,
+							"spawn_method": 3.0,
+							"spawn_state": 0.0,
+							"activation_behavior": 2.0,
+							"activation_vx": -4.5,
+							"activation_vy": 12.0,
+							"activation_vz": 0.0
+						},
+						{
+							"x": 706.0,
+							"y": 0.0,
+							"z": 238.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 120.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								},
+								{
+									"action": 1.0,
+									"duration": 60.0,
+									"position": {
+										"x": 912.0,
+										"y": 0.0,
+										"z": 236.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"enemy_type": "Putty (Blade)"
+						},
+						{
+							"x": 1496.0,
+							"y": 0.0,
+							"z": 258.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 120.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								},
+								{
+									"action": 1.0,
+									"duration": 60.0,
+									"position": {
+										"x": 1265.0,
+										"y": 0.0,
+										"z": 258.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"enemy_type": "Putty (Blade)",
+							"minimum_players": 2.0
+						}
+					]
+				}
+			]
+		},
+		{
+			"trigger": {
+				"x": 1359.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"script": "",
+					"enemies": [
+						{
+							"enemy_type": "Tenga",
+							"spawn_method": 4.0,
+							"x": 1530.0,
+							"y": 0.0,
+							"z": 196.0,
+							"action_sequence": [],
+							"vx": -0.7,
+							"vy": 13.8,
+							"vz": -0.6,
+							"hflip": true
+						},
+						{
+							"x": 1150.0,
+							"y": 0.0,
+							"z": 201.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 4.0,
+							"vx": 0.6,
+							"vy": 13.3,
+							"vz": -0.7
+						},
+						{
+							"x": 1328.0,
+							"y": 335.0,
+							"z": 257.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"minimum_players": 2.0
+						}
+					]
+				},
+				{
+					"enemies": [
+						{
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 1.0,
+							"x": 1239.0,
+							"y": 0.0,
+							"z": 160.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 160.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							]
+						},
+						{
+							"x": 1630.0,
+							"y": 0.0,
+							"z": 240.0,
+							"action_sequence": [],
+							"spawn_method": 2.0,
+							"vx": -3.1,
+							"vy": 14.1,
+							"vz": 0.0,
+							"enemy_type": "Tenga"
+						},
+						{
+							"x": 1295.0,
+							"y": 0.0,
+							"z": 176.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 120.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 1.0
+						},
+						{
+							"x": 1372.0,
+							"y": 0.0,
+							"z": 163.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 200.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 1.0,
+							"minimum_players": 2.0
+						},
+						{
+							"x": 1546.0,
+							"y": 0.0,
+							"z": 195.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 4.0,
+							"vx": -0.7,
+							"vy": 11.5,
+							"vz": -0.5,
+							"minimum_players": 2.0
+						}
+					]
+				}
+			]
+		},
+		{
+			"trigger": {
+				"x": 1939.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"broadcast_event": "",
+					"enemies": [
+						{
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 3.0,
+							"x": 2128.0,
+							"y": 0.0,
+							"z": 175.0,
+							"action_sequence": [],
+							"spawn_state": 1.0,
+							"activation_behavior": 0.0,
+							"activation_vx": -3.5,
+							"activation_vy": 10.5,
+							"activation_vz": 0.0
+						},
+						{
+							"x": 2052.0,
+							"y": 0.0,
+							"z": 128.0,
+							"action_sequence": [],
+							"spawn_method": 3.0,
+							"spawn_state": 1.0,
+							"activation_behavior": 0.0,
+							"activation_vx": -4.1,
+							"activation_vy": 11.2,
+							"activation_vz": -0.6,
+							"hflip": true
+						},
+						{
+							"x": 2248.0,
+							"y": 0.0,
+							"z": 166.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 100.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								},
+								{
+									"action": 1.0,
+									"duration": 60.0,
+									"position": {
+										"x": 2163.0,
+										"y": 0.0,
+										"z": 137.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"carrying": 9.0
+						}
+					]
+				},
+				{
+					"enemies": [
+						{
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 4.0,
+							"x": 2029.0,
+							"y": 0.0,
+							"z": 130.0,
+							"action_sequence": [],
+							"vx": -0.3,
+							"vy": 10.5,
+							"vz": -0.6,
+							"hflip": true
+						},
+						{
+							"x": 2144.0,
+							"y": 0.0,
+							"z": 127.0,
+							"action_sequence": [],
+							"spawn_method": 4.0,
+							"vx": -0.4,
+							"vy": 10.2,
+							"vz": -0.9,
+							"enemy_type": "Putty (Patroller)",
+							"hflip": true
+						},
+						{
+							"x": 1595.0,
+							"y": 0.0,
+							"z": 264.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 60.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								},
+								{
+									"action": 2.0,
+									"duration": 60.0,
+									"position": {
+										"x": 1774.0,
+										"y": 0.0,
+										"z": 237.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"minimum_players": 2.0
+						},
+						{
+							"x": 1613.0,
+							"y": 0.0,
+							"z": 242.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 60.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								},
+								{
+									"action": 2.0,
+									"duration": 60.0,
+									"position": {
+										"x": 1770.0,
+										"y": 0.0,
+										"z": 189.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"minimum_players": 2.0
+						},
+						{
+							"x": 2270.0,
+							"y": 0.0,
+							"z": 141.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 120.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"carrying": 3.0,
+							"hflip": true
+						},
+						{
+							"x": 1821.0,
+							"y": 0.0,
+							"z": 129.0,
+							"action_sequence": [],
+							"spawn_method": 4.0,
+							"vx": 0.5,
+							"vy": 11.0,
+							"vz": -0.6,
+							"minimum_players": 2.0
+						}
+					],
+					"script": ""
+				},
+				{
+					"enemies": [],
+					"script": "cutscene(cs_ep1_rooftop_2)"
+				}
+			]
+		},
+		{
+			"trigger": {
+				"x": 2404.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"broadcast_event": "",
+					"enemies": [
+						{
+							"enemy_type": "Putty (Blade)",
+							"spawn_method": 4.0,
+							"x": 2620.0,
+							"y": 0.0,
+							"z": 188.0,
+							"action_sequence": [],
+							"vx": -0.2,
+							"vy": 9.1,
+							"vz": 0.0,
+							"hflip": true
+						},
+						{
+							"x": 2624.0,
+							"y": 0.0,
+							"z": 200.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 120.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 4.0,
+							"enemy_type": "Putty (Blade)",
+							"vx": -0.1,
+							"vy": 9.9,
+							"vz": 0.0,
+							"hflip": true,
+							"minimum_players": 2.0
+						},
+						{
+							"x": 2690.0,
+							"y": 0.0,
+							"z": 235.0,
+							"action_sequence": [],
+							"spawn_method": 7.0,
+							"vx": -4.5,
+							"vy": 12.0,
+							"vz": -1.2,
+							"hflip": true
+						},
+						{
+							"x": 2070.0,
+							"y": 0.0,
+							"z": 161.0,
+							"action_sequence": [],
+							"spawn_method": 7.0,
+							"vx": 5.3,
+							"vy": 11.3,
+							"vz": -1.4,
+							"hflip": false
+						}
+					]
+				}
+			]
+		},
+		{
+			"trigger": {
+				"x": 2997.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"script": "",
+					"enemies": [
+						{
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 3.0,
+							"x": 3125.0,
+							"y": 0.0,
+							"z": 220.0,
+							"action_sequence": [],
+							"carrying": 2.0,
+							"spawn_state": 0.0,
+							"activation_behavior": 0.0,
+							"hflip": true
+						},
+						{
+							"x": 2936.0,
+							"y": 0.0,
+							"z": 193.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 60.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 4.0,
+							"enemy_type": "Tenga",
+							"vx": -1.0,
+							"vy": 12.9,
+							"vz": -0.9,
+							"hflip": true
+						},
+						{
+							"x": 3070.0,
+							"y": 0.0,
+							"z": 213.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 60.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"enemy_type": "Tenga",
+							"spawn_method": 4.0,
+							"vx": -1.9,
+							"vy": 14.0,
+							"vz": -0.6,
+							"minimum_players": 2.0,
+							"hflip": true
+						}
+					]
+				},
+				{
+					"enemies": [
+						{
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 0.0,
+							"x": 2688.0,
+							"y": 0.0,
+							"z": 229.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 30.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								},
+								{
+									"action": 2.0,
+									"duration": 60.0,
+									"position": {
+										"x": 2916.0,
+										"y": 0.0,
+										"z": 222.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							]
+						},
+						{
+							"x": 2688.0,
+							"y": 0.0,
+							"z": 254.0,
+							"action_sequence": [
+								{
+									"action": 2.0,
+									"duration": 60.0,
+									"position": {
+										"x": 2946.0,
+										"y": 0.0,
+										"z": 247.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							]
+						},
+						{
+							"x": 3367.0,
+							"y": 0.0,
+							"z": 227.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 60.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								},
+								{
+									"action": 3.0,
+									"duration": 60.0,
+									"position": {
+										"x": 3195.0,
+										"y": 0.0,
+										"z": 225.0
+									},
+									"velocity": {
+										"x": -5.4,
+										"y": 9.5,
+										"z": 0.0
+									}
+								}
+							],
+							"enemy_type": "Putty (Big Fist)"
+						}
+					]
+				}
+			]
+		},
+		{
+			"trigger": {
+				"x": 3491.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"script": "",
+					"enemies": [
+						{
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 3.0,
+							"x": 3572.0,
+							"y": 0.0,
+							"z": 166.0,
+							"action_sequence": [],
+							"spawn_state": 1.0,
+							"activation_behavior": 0.0,
+							"hflip": true
+						},
+						{
+							"x": 3342.0,
+							"y": 0.0,
+							"z": 197.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 4.0,
+							"vx": 0.5,
+							"vy": 13.0,
+							"vz": -0.8
+						},
+						{
+							"x": 3576.0,
+							"y": 0.0,
+							"z": 201.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 4.0,
+							"vx": -0.1,
+							"vy": 14.8,
+							"vz": 0.0,
+							"hflip": true
+						}
+					]
+				}
+			]
+		},
+		{
+			"trigger": {
+				"x": 3927.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"script": "",
+					"enemies": [
+						{
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 1.0,
+							"x": 4078.0,
+							"y": 0.0,
+							"z": 151.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 40.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"hflip": true
+						},
+						{
+							"x": 4110.0,
+							"y": 0.0,
+							"z": 185.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 20.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 1.0,
+							"hflip": true
+						},
+						{
+							"x": 4143.0,
+							"y": 0.0,
+							"z": 218.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 60.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"hflip": true,
+							"spawn_method": 1.0,
+							"minimum_players": 2.0
+						},
+						{
+							"x": 3868.0,
+							"y": 0.0,
+							"z": 146.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 160.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 1.0
+						},
+						{
+							"x": 3849.0,
+							"y": 0.0,
+							"z": 182.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 120.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 1.0
+						},
+						{
+							"x": 3823.0,
+							"y": 0.0,
+							"z": 219.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 140.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 1.0,
+							"minimum_players": 2.0
+						}
+					]
+				}
+			]
+		},
+		{
+			"trigger": {
+				"x": 4186.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"script": "",
+					"enemies": [
+						{
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 4.0,
+							"x": 4357.0,
+							"y": 0.0,
+							"z": 212.0,
+							"action_sequence": [],
+							"vx": -0.5,
+							"vy": 15.2,
+							"vz": -1.2,
+							"hflip": true
+						},
+						{
+							"x": 4239.0,
+							"y": 0.0,
+							"z": 147.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 4.0,
+							"vx": -0.3,
+							"vy": 11.7,
+							"vz": 0.0,
+							"hflip": true
+						},
+						{
+							"x": 4178.0,
+							"y": 0.0,
+							"z": 121.0,
+							"action_sequence": [],
+							"spawn_method": 4.0,
+							"vx": -0.3,
+							"vy": 10.7,
+							"vz": 0.0,
+							"hflip": true,
+							"minimum_players": 2.0
+						},
+						{
+							"x": 4017.0,
+							"y": 0.0,
+							"z": 164.0,
+							"action_sequence": [],
+							"spawn_method": 4.0,
+							"vx": 0.4,
+							"vy": 11.8,
+							"vz": 0.0,
+							"minimum_players": 2.0
+						},
+						{
+							"x": 4062.0,
+							"y": 0.0,
+							"z": 141.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 4.0,
+							"vx": 0.1,
+							"vy": 11.5,
+							"vz": -0.2
+						}
+					]
+				}
+			]
+		},
+		{
+			"trigger": {
+				"x": 4685.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"script": "",
+					"enemies": [
+						{
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 2.0,
+							"x": 4979.0,
+							"y": 0.0,
+							"z": 164.0,
+							"action_sequence": [],
+							"vx": -5.8,
+							"vy": 11.7,
+							"vz": 1.8
+						},
+						{
+							"x": 4264.0,
+							"y": 0.0,
+							"z": 220.0,
+							"action_sequence": [],
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 2.0,
+							"vx": 6.8,
+							"vy": 12.7,
+							"vz": -2.0
+						},
+						{
+							"x": 4580.0,
+							"y": 0.0,
+							"z": 54.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 3.0,
+							"spawn_state": 11.0,
+							"activation_behavior": 1.0,
+							"hflip": true,
+							"activation_vx": -1.4,
+							"activation_vy": 10.4,
+							"activation_vz": 3.3
+						},
+						{
+							"x": 4650.0,
+							"y": 0.0,
+							"z": 55.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 3.0,
+							"spawn_state": 11.0,
+							"activation_behavior": 1.0,
+							"activation_vx": 1.1,
+							"activation_vy": 10.5,
+							"activation_vz": 3.4
+						}
+					]
+				}
+			]
+		},
+		{
+			"trigger": {
+				"x": 5295.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"script": "",
+					"enemies": [
+						{
+							"x": 5352.0,
+							"y": 0.0,
+							"z": 180.0,
+							"action_sequence": [],
+							"spawn_method": 3.0,
+							"spawn_state": 10.0,
+							"activation_behavior": 0.0,
+							"enemy_type": "Tenga",
+							"hflip": true
+						},
+						{
+							"x": 5478.0,
+							"y": 0.0,
+							"z": 213.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 3.0,
+							"spawn_state": 11.0,
+							"activation_behavior": 1.0,
+							"hflip": true,
+							"activation_vx": -1.1,
+							"activation_vy": 12.2,
+							"activation_vz": -1.0
+						},
+						{
+							"x": 4819.0,
+							"y": 0.0,
+							"z": 183.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 160.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								},
+								{
+									"action": 3.0,
+									"duration": 60.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 8.3,
+										"y": 12.0,
+										"z": 0.6
+									}
+								}
+							],
+							"spawn_method": 0.0,
+							"vx": 6.3,
+							"vy": 12.4,
+							"vz": 0.0
+						},
+						{
+							"x": 4847.0,
+							"y": 0.0,
+							"z": 250.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 120.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								},
+								{
+									"action": 3.0,
+									"duration": 60.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 7.4,
+										"y": 12.0,
+										"z": -0.5
+									}
+								}
+							],
+							"spawn_method": 0.0,
+							"vx": 6.4,
+							"vy": 12.5,
+							"vz": -1.0
+						},
+						{
+							"x": 4809.0,
+							"y": 100.0,
+							"z": 194.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 100.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								},
+								{
+									"action": 3.0,
+									"duration": 60.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 9.5,
+										"y": 12.9,
+										"z": 0.8
+									}
+								}
+							],
+							"enemy_type": "Putty (Big Fist)",
+							"minimum_players": 2.0
+						}
+					]
+				},
+				{
+					"enemies": [
+						{
+							"enemy_type": "Tenga",
+							"spawn_method": 4.0,
+							"x": 5150.0,
+							"y": 0.0,
+							"z": 239.0,
+							"action_sequence": [],
+							"vx": 0.6,
+							"vy": 11.8,
+							"vz": -1.9
+						},
+						{
+							"x": 5269.0,
+							"y": 0.0,
+							"z": 220.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 4.0,
+							"vx": 0.2,
+							"vy": 12.1,
+							"vz": -1.4,
+							"minimum_players": 2.0
+						},
+						{
+							"x": 5380.0,
+							"y": 0.0,
+							"z": 232.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"spawn_method": 4.0,
+							"vx": -0.6,
+							"vy": 12.6,
+							"vz": -1.7
+						},
+						{
+							"x": 5502.0,
+							"y": 0.0,
+							"z": 181.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 100.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"enemy_type": "Putty (Big Fist)",
+							"spawn_method": 1.0
+						},
+						{
+							"x": 5090.0,
+							"y": 0.0,
+							"z": 251.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 100.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"enemy_type": "Putty (Big Fist)",
+							"spawn_method": 1.0,
+							"minimum_players": 2.0
+						}
+					]
+				}
+			]
+		},
+		{
+			"trigger": {
+				"x": 5839.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"script": "",
+					"enemies": [
+						{
+							"enemy_type": "Putty (Patroller)",
+							"spawn_method": 1.0,
+							"x": 5947.0,
+							"y": 0.0,
+							"z": 190.0,
+							"action_sequence": [],
+							"hflip": true
+						},
+						{
+							"x": 6039.0,
+							"y": 0.0,
+							"z": 207.0,
+							"action_sequence": [],
+							"enemy_type": "Putty (Blade)",
+							"spawn_method": 1.0,
+							"hflip": true
+						},
+						{
+							"x": 5999.0,
+							"y": 0.0,
+							"z": 207.0,
+							"action_sequence": [],
+							"enemy_type": "Putty (Big Fist)",
+							"spawn_method": 1.0,
+							"hflip": true,
+							"minimum_players": 2.0
+						},
+						{
+							"x": 5966.0,
+							"y": 0.0,
+							"z": 221.0,
+							"action_sequence": [],
+							"spawn_method": 1.0,
+							"hflip": true
+						}
+					]
+				},
+				{
+					"enemies": [
+						{
+							"enemy_type": "Tenga",
+							"spawn_method": 0.0,
+							"x": 5935.0,
+							"y": 185.0,
+							"z": 172.0,
+							"action_sequence": []
+						},
+						{
+							"x": 5644.0,
+							"y": 208.0,
+							"z": 181.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga"
+						},
+						{
+							"x": 6030.0,
+							"y": 270.0,
+							"z": 210.0,
+							"action_sequence": [],
+							"enemy_type": "Tenga",
+							"minimum_players": 2.0
+						},
+						{
+							"x": 5696.0,
+							"y": 0.0,
+							"z": 167.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 140.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 1.0
+						},
+						{
+							"x": 5885.0,
+							"y": 0.0,
+							"z": 165.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 160.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 1.0
+						},
+						{
+							"x": 5977.0,
+							"y": 0.0,
+							"z": 191.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 180.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 1.0,
+							"hflip": true
+						},
+						{
+							"x": 5783.0,
+							"y": 0.0,
+							"z": 257.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 200.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 1.0,
+							"minimum_players": 2.0
+						},
+						{
+							"x": 5843.0,
+							"y": 0.0,
+							"z": 257.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 220.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 1.0,
+							"minimum_players": 2.0
+						},
+						{
+							"x": 6037.0,
+							"y": 0.0,
+							"z": 248.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 240.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 1.0,
+							"minimum_players": 3.0,
+							"hflip": true
+						},
+						{
+							"x": 6063.0,
+							"y": 0.0,
+							"z": 230.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 260.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"spawn_method": 1.0,
+							"minimum_players": 2.0,
+							"hflip": true
+						}
+					]
+				}
+			]
+		},
+		{
+			"trigger": {
+				"x": 6480.0,
+				"y": 135.0
+			},
+			"phases": [
+				{
+					"enemies": [],
+					"script": "cutscene(cs_ep1_goldar_0)",
+					"phase_fuse": 0.0
+				},
+				{
+					"enemies": [
+						{
+							"x": 6628.0,
+							"y": 0.0,
+							"z": 195.0,
+							"action_sequence": [
+								{
+									"action": 0.0,
+									"duration": 60.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								},
+								{
+									"action": 5.0,
+									"duration": 60.0,
+									"position": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									},
+									"velocity": {
+										"x": 0.0,
+										"y": 0.0,
+										"z": 0.0
+									}
+								}
+							],
+							"enemy_type": "Boss (Goldar)",
+							"spawn_method": 3.0,
+							"spawn_state": 0.0,
+							"activation_behavior": 0.0,
+							"hflip": true
+						}
+					]
+				}
+			]
+		}
+	],
+	"props": {
+		"collider_rooftop": [
+			{
+				"name": "collider_rooftop",
+				"position": {
+					"x": 250.0,
+					"y": 0.0,
+					"z": 131.0
+				},
+				"event_subscription": {}
+			}
+		],
+		"rooftop_plank_01": [],
+		"ac_1": [
+			{
+				"name": "ac_1",
+				"position": {
+					"x": 448.0,
+					"y": 94.0,
+					"z": 181.0
+				}
+			},
+			{
+				"name": "ac_1",
+				"position": {
+					"x": 406.0,
+					"y": 94.0,
+					"z": 181.0
+				}
+			},
+			{
+				"name": "ac_1",
+				"position": {
+					"x": 1367.0,
+					"y": 0.0,
+					"z": 232.0
+				}
+			},
+			{
+				"name": "ac_1",
+				"position": {
+					"x": 3269.0,
+					"y": 0.0,
+					"z": 173.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "ac_1",
+				"position": {
+					"x": 6044.0,
+					"y": 0.0,
+					"z": 292.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"ac_2": [
+			{
+				"name": "ac_2",
+				"position": {
+					"x": 1115.0,
+					"y": 0.0,
+					"z": 262.0
+				}
+			},
+			{
+				"name": "ac_2",
+				"position": {
+					"x": 1434.0,
+					"y": 0.0,
+					"z": 232.0
+				}
+			},
+			{
+				"name": "ac_2",
+				"position": {
+					"x": 3512.0,
+					"y": 0.0,
+					"z": 172.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "ac_2",
+				"position": {
+					"x": 5208.0,
+					"y": 0.0,
+					"z": 172.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "ac_2",
+				"position": {
+					"x": 5995.0,
+					"y": 0.0,
+					"z": 257.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "ac_2",
+				"position": {
+					"x": 5802.0,
+					"y": 0.0,
+					"z": 172.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"ac_3": [
+			{
+				"name": "ac_3",
+				"position": {
+					"x": 3446.0,
+					"y": 0.0,
+					"z": 282.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "ac_3",
+				"position": {
+					"x": 3589.0,
+					"y": 0.0,
+					"z": 282.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "ac_3",
+				"position": {
+					"x": 5963.0,
+					"y": 0.0,
+					"z": 297.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"pole": [
+			{
+				"name": "pole",
+				"position": {
+					"x": 1624.0,
+					"y": 0.0,
+					"z": 208.0
+				}
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 1649.0,
+					"y": 0.0,
+					"z": 183.0
+				}
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 1674.0,
+					"y": 0.0,
+					"z": 158.0
+				}
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 1599.0,
+					"y": 0.0,
+					"z": 233.0
+				}
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 1574.0,
+					"y": 0.0,
+					"z": 258.0
+				}
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 1549.0,
+					"y": 0.0,
+					"z": 283.0
+				}
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 1524.0,
+					"y": 0.0,
+					"z": 308.0
+				}
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2012.0,
+					"y": 0.0,
+					"z": 302.0
+				}
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2037.0,
+					"y": 0.0,
+					"z": 277.0
+				}
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2062.0,
+					"y": 0.0,
+					"z": 252.0
+				}
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2088.0,
+					"y": 0.0,
+					"z": 229.0
+				}
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2111.0,
+					"y": 0.0,
+					"z": 204.0
+				}
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2149.0,
+					"y": 0.0,
+					"z": 204.0
+				}
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2207.0,
+					"y": 0.0,
+					"z": 204.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2245.0,
+					"y": 0.0,
+					"z": 204.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2269.0,
+					"y": 0.0,
+					"z": 227.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2294.0,
+					"y": 0.0,
+					"z": 252.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2319.0,
+					"y": 0.0,
+					"z": 277.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2344.0,
+					"y": 0.0,
+					"z": 302.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2570.0,
+					"y": 0.0,
+					"z": 143.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2545.0,
+					"y": 0.0,
+					"z": 121.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2519.0,
+					"y": 0.0,
+					"z": 95.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2494.0,
+					"y": 0.0,
+					"z": 71.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2600.0,
+					"y": 0.0,
+					"z": 144.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2638.0,
+					"y": 0.0,
+					"z": 144.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2676.0,
+					"y": 0.0,
+					"z": 144.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2706.0,
+					"y": 0.0,
+					"z": 144.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2728.0,
+					"y": 0.0,
+					"z": 164.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "pole",
+				"position": {
+					"x": 2754.0,
+					"y": 0.0,
+					"z": 190.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			}
+		],
+		"cardboard_box_01": [
+			{
+				"name": "cardboard_box_01",
+				"position": {
+					"x": 592.0,
+					"y": 0.0,
+					"z": 173.0
+				}
+			},
+			{
+				"name": "cardboard_box_01",
+				"position": {
+					"x": 1772.0,
+					"y": 0.0,
+					"z": 93.0
+				}
+			},
+			{
+				"name": "cardboard_box_01",
+				"position": {
+					"x": 2717.0,
+					"y": 0.0,
+					"z": 184.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "cardboard_box_01",
+				"position": {
+					"x": 2870.0,
+					"y": 0.0,
+					"z": 155.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "cardboard_box_01",
+				"position": {
+					"x": 4083.0,
+					"y": 0.0,
+					"z": 115.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "cardboard_box_01",
+				"position": {
+					"x": 4595,
+					"y": 0.0,
+					"z": 136
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"cardboard_box_03": [
+			{
+				"name": "cardboard_box_03",
+				"position": {
+					"x": 605.0,
+					"y": 0.0,
+					"z": 185.0
+				}
+			},
+			{
+				"name": "cardboard_box_03",
+				"position": {
+					"x": 357.0,
+					"y": 95.0,
+					"z": 184.0
+				}
+			},
+			{
+				"name": "cardboard_box_03",
+				"position": {
+					"x": 1803.0,
+					"y": 0.0,
+					"z": 81.0
+				}
+			},
+			{
+				"name": "cardboard_box_03",
+				"position": {
+					"x": 2877.0,
+					"y": 0.0,
+					"z": 168.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "cardboard_box_03",
+				"position": {
+					"x": 3471.0,
+					"y": 0.0,
+					"z": 176.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "cardboard_box_03",
+				"position": {
+					"x": 3987.0,
+					"y": 0.0,
+					"z": 114.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "cardboard_box_03",
+				"position": {
+					"x": 5168.0,
+					"y": 0.0,
+					"z": 178.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "cardboard_box_03",
+				"position": {
+					"x": 4619,
+					"y": 0.0,
+					"z": 146
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "cardboard_box_03",
+				"position": {
+					"x": 5858.0,
+					"y": 0.0,
+					"z": 167.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"crate_00": [
+			{
+				"name": "crate",
+				"position": {
+					"x": 2685,
+					"y": 0.0,
+					"z": 172
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true,
+				"spawn": {
+					"override_spawn": true,
+					"food": 2.0
+				}
+			},
+			{
+				"name": "crate",
+				"position": {
+					"x": 4034.0,
+					"y": 0.0,
+					"z": 127.0
+				},
+				"spawn": {
+					"override_spawn": true,
+					"coins": 3.0,
+					"food": 0.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "crate",
+				"position": {
+					"x": 4650,
+					"y": 0.0,
+					"z": 146
+				},
+				"spawn": {
+					"override_spawn": true,
+					"coins": 3.0,
+					"food": 0.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"cardboard_box_02": [
+			{
+				"name": "cardboard_box_02",
+				"position": {
+					"x": 1748.0,
+					"y": 0.0,
+					"z": 106.0
+				}
+			},
+			{
+				"name": "cardboard_box_02",
+				"position": {
+					"x": 2919.0,
+					"y": 0.0,
+					"z": 147.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"trashcan": [
+			{
+				"name": "trashcan",
+				"position": {
+					"x": 5986.0,
+					"y": 0.0,
+					"z": 167.0
+				},
+				"spawn": {
+					"override_spawn": true,
+					"food": 2.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"instance_death_script": {}
+			},
+			{
+				"name": "trashcan",
+				"position": {
+					"x": 6011.0,
+					"y": 0.0,
+					"z": 176.0
+				},
+				"spawn": {
+					"override_spawn": true,
+					"food": 2.0,
+					"gogo": false
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"instance_death_script": {}
+			},
+			{
+				"name": "trashcan",
+				"position": {
+					"x": 5152.0,
+					"y": 0.0,
+					"z": 193.0
+				},
+				"spawn": {
+					"override_spawn": true,
+					"food": 2.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"instance_death_script": {}
+			},
+			{
+				"name": "trashcan",
+				"position": {
+					"x": 1785.0,
+					"y": 0.0,
+					"z": 100.0
+				},
+				"spawn": {
+					"override_spawn": true,
+					"food": 0.0,
+					"collectable": true,
+					"collectable_type": 3.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"instance_death_script": {}
+			}
+		],
+		"glass_angled": [
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 1612.0,
+					"y": 0.0,
+					"z": 211.0
+				}
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 1637.0,
+					"y": 0.0,
+					"z": 186.0
+				}
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 1662.0,
+					"y": 0.0,
+					"z": 161.0
+				}
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 1687.0,
+					"y": 0.0,
+					"z": 136.0
+				}
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 1587.0,
+					"y": 0.0,
+					"z": 236.0
+				}
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 1562.0,
+					"y": 0.0,
+					"z": 261.0
+				}
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 1537.0,
+					"y": 0.0,
+					"z": 286.0
+				}
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 2025.0,
+					"y": 0.0,
+					"z": 280.0
+				}
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 2000.0,
+					"y": 0.0,
+					"z": 326.0
+				}
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 2050.0,
+					"y": 0.0,
+					"z": 255.0
+				}
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 2075.0,
+					"y": 0.0,
+					"z": 230.0
+				}
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 2100.0,
+					"y": 0.0,
+					"z": 205.0
+				}
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 2331.0,
+					"y": 0.0,
+					"z": 280.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 2256.0,
+					"y": 0.0,
+					"z": 205.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 2356.0,
+					"y": 0.0,
+					"z": 322.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 2281.0,
+					"y": 0.0,
+					"z": 230.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 2306.0,
+					"y": 0.0,
+					"z": 255.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 2506.0,
+					"y": 0.0,
+					"z": 73.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 2532.0,
+					"y": 0.0,
+					"z": 99.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			},
+			{
+				"name": "glass_angled",
+				"position": {
+					"x": 2557.0,
+					"y": 0.0,
+					"z": 121.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			}
+		],
+		"roof_rail": [
+			{
+				"name": "roof_rail",
+				"position": {
+					"x": 218.0,
+					"y": 320.0,
+					"z": 574.0
+				}
+			}
+		],
+		"exploding_barrel": [
+			{
+				"name": "exploding_barrel",
+				"position": {
+					"x": 3021.0,
+					"y": 0.0,
+					"z": 176.0
+				}
+			},
+			{
+				"name": "exploding_barrel",
+				"position": {
+					"x": 3030.0,
+					"y": 0.0,
+					"z": 161.0
+				}
+			},
+			{
+				"name": "exploding_barrel",
+				"position": {
+					"x": 3054.0,
+					"y": 0.0,
+					"z": 174.0
+				}
+			}
+		],
+		"glass": [
+			{
+				"name": "glass",
+				"position": {
+					"x": 2129.0,
+					"y": 0.0,
+					"z": 204.0
+				}
+			},
+			{
+				"name": "glass",
+				"position": {
+					"x": 2227.0,
+					"y": 0.0,
+					"z": 205.0
+				},
+				"event_subscription": {},
+				"hflip": true
+			}
+		],
+		"chair_01": [
+			{
+				"name": "chair_01",
+				"position": {
+					"x": 1890.0,
+					"y": 0.0,
+					"z": 244.0
+				}
+			},
+			{
+				"name": "chair_01",
+				"position": {
+					"x": 1906.0,
+					"y": 0.0,
+					"z": 112.0
+				}
+			},
+			{
+				"name": "chair_01",
+				"position": {
+					"x": 2560.0,
+					"y": 0.0,
+					"z": 240.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "chair_01",
+				"position": {
+					"x": 2393.0,
+					"y": 0.0,
+					"z": 159.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "chair_01",
+				"position": {
+					"x": 2501.0,
+					"y": 0.0,
+					"z": 111.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "chair_01",
+				"position": {
+					"x": 4797.0,
+					"y": 0.0,
+					"z": 138.0
+				},
+				"spawn": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"chair_02": [
+			{
+				"name": "chair_02",
+				"position": {
+					"x": 1907.0,
+					"y": 0.0,
+					"z": 141.0
+				}
+			},
+			{
+				"name": "chair_02",
+				"position": {
+					"x": 1928.0,
+					"y": 0.0,
+					"z": 265.0
+				}
+			},
+			{
+				"name": "chair_02",
+				"position": {
+					"x": 2526.0,
+					"y": 0.0,
+					"z": 266.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "chair_02",
+				"position": {
+					"x": 2369.0,
+					"y": 0.0,
+					"z": 183.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "chair_02",
+				"position": {
+					"x": 2477.0,
+					"y": 0.0,
+					"z": 135.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "chair_02",
+				"position": {
+					"x": 4797.0,
+					"y": 0.0,
+					"z": 171.0
+				},
+				"spawn": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"table_01": [
+			{
+				"name": "table_01",
+				"position": {
+					"x": 2455.0,
+					"y": 0.0,
+					"z": 104.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"chair_03": [
+			{
+				"name": "chair_03",
+				"position": {
+					"x": 2465.0,
+					"y": 0.0,
+					"z": 249.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "chair_03",
+				"position": {
+					"x": 2301.0,
+					"y": 0.0,
+					"z": 175.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "chair_03",
+				"position": {
+					"x": 2403.0,
+					"y": 0.0,
+					"z": 120.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "chair_03",
+				"position": {
+					"x": 1976.0,
+					"y": 0.0,
+					"z": 130.0
+				}
+			},
+			{
+				"name": "chair_03",
+				"position": {
+					"x": 1984.0,
+					"y": 0.0,
+					"z": 249.0
+				}
+			},
+			{
+				"name": "chair_03",
+				"position": {
+					"x": 4726,
+					"y": 0.0,
+					"z": 153
+				},
+				"spawn": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"chair_04": [
+			{
+				"name": "chair_04",
+				"position": {
+					"x": 2409.0,
+					"y": 0.0,
+					"z": 95.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "chair_04",
+				"position": {
+					"x": 2319.0,
+					"y": 0.0,
+					"z": 130.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "chair_04",
+				"position": {
+					"x": 2484.0,
+					"y": 0.0,
+					"z": 213.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "chair_04",
+				"position": {
+					"x": 1973.0,
+					"y": 0.0,
+					"z": 213.0
+				}
+			}
+		],
+		"plant": [
+			{
+				"name": "plant",
+				"position": {
+					"x": 2106.0,
+					"y": 0.0,
+					"z": 191.0
+				}
+			},
+			{
+				"name": "plant",
+				"position": {
+					"x": 1730.0,
+					"y": 0.0,
+					"z": 271.0
+				}
+			},
+			{
+				"name": "plant",
+				"position": {
+					"x": 1905.0,
+					"y": 0.0,
+					"z": 85.0
+				}
+			},
+			{
+				"name": "plant",
+				"position": {
+					"x": 2254.0,
+					"y": 0.0,
+					"z": 193.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "plant",
+				"position": {
+					"x": 2672.0,
+					"y": 0.0,
+					"z": 278.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "plant",
+				"position": {
+					"x": 2592.0,
+					"y": 0.0,
+					"z": 164.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "plant",
+				"position": {
+					"x": 5398.0,
+					"y": 0.0,
+					"z": 232.0
+				},
+				"spawn": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "plant",
+				"position": {
+					"x": 4834.0,
+					"y": 0.0,
+					"z": 190.0
+				},
+				"spawn": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "plant",
+				"position": {
+					"x": 4902.0,
+					"y": 0.0,
+					"z": 261.0
+				},
+				"spawn": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "plant",
+				"position": {
+					"x": 4518.0,
+					"y": 0.0,
+					"z": 188.0
+				},
+				"spawn": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "plant",
+				"position": {
+					"x": 5722.0,
+					"y": 0.0,
+					"z": 232.0
+				},
+				"spawn": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"bird_hoppy": [
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 872.0,
+					"y": 0.0,
+					"z": 212.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 841.0,
+					"y": 0.0,
+					"z": 194.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 847.0,
+					"y": 0.0,
+					"z": 232.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 2034.0,
+					"y": 0.0,
+					"z": 187.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 2009.0,
+					"y": 0.0,
+					"z": 175.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 1750.0,
+					"y": 0.0,
+					"z": 154.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 1797.0,
+					"y": 0.0,
+					"z": 183.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 1695.0,
+					"y": 0.0,
+					"z": 216.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 254.0,
+					"y": 94.0,
+					"z": 245.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 250.0,
+					"y": 94.0,
+					"z": 269.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 232.0,
+					"y": 94.0,
+					"z": 255.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 351.0,
+					"y": 94.0,
+					"z": 207.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 409.0,
+					"y": 94.0,
+					"z": 216.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 207.0,
+					"y": 94.0,
+					"z": 196.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 248.0,
+					"y": 94.0,
+					"z": 189.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 5794.0,
+					"y": 0.0,
+					"z": 212.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 5850.0,
+					"y": 0.0,
+					"z": 195.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 5845.0,
+					"y": 0.0,
+					"z": 239.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 5830.0,
+					"y": 0.0,
+					"z": 217.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 5047.0,
+					"y": 0.0,
+					"z": 214.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 5086.0,
+					"y": 0.0,
+					"z": 203.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 5104.0,
+					"y": 0.0,
+					"z": 232.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 4765,
+					"y": 0.0,
+					"z": 200
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 4564,
+					"y": 0.0,
+					"z": 165
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 3393.0,
+					"y": 0.0,
+					"z": 187.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 3430.0,
+					"y": 0.0,
+					"z": 209.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 3455.0,
+					"y": 0.0,
+					"z": 198.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 4022.0,
+					"y": 0.0,
+					"z": 194.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 3879.0,
+					"y": 0.0,
+					"z": 142.0
+				}
+			},
+			{
+				"name": "bird_hoppy",
+				"position": {
+					"x": 4028.0,
+					"y": 0.0,
+					"z": 150.0
+				}
+			}
+		],
+		"table_02": [
+			{
+				"name": "table_02",
+				"position": {
+					"x": 1931.0,
+					"y": 0.0,
+					"z": 113.0
+				}
+			},
+			{
+				"name": "table_02",
+				"position": {
+					"x": 2513.0,
+					"y": 0.0,
+					"z": 234.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "table_02",
+				"position": {
+					"x": 4774.0,
+					"y": 0.0,
+					"z": 139.0
+				},
+				"spawn": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"table_03": [
+			{
+				"name": "table_03",
+				"position": {
+					"x": 1935.0,
+					"y": 0.0,
+					"z": 234.0
+				}
+			},
+			{
+				"name": "table_03",
+				"position": {
+					"x": 2346.0,
+					"y": 0.0,
+					"z": 154.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"cat": [
+			{
+				"name": "cat",
+				"position": {
+					"x": 6524.0,
+					"y": 0.0,
+					"z": 55.0
+				}
+			}
+		],
+		"billboard": [
+			{
+				"name": "billboard",
+				"position": {
+					"x": 1330.0,
+					"y": 0.0,
+					"z": 9.0
+				}
+			}
+		],
+		"steam": [
+			{
+				"name": "steam",
+				"position": {
+					"x": 1107.0,
+					"y": 33.0,
+					"z": 257.0
+				}
+			},
+			{
+				"name": "steam",
+				"position": {
+					"x": 1426.0,
+					"y": 33.0,
+					"z": 225.0
+				}
+			},
+			{
+				"name": "steam",
+				"position": {
+					"x": 414.0,
+					"y": 128.0,
+					"z": 183.0
+				}
+			},
+			{
+				"name": "steam",
+				"position": {
+					"x": 5234.0,
+					"y": 44.0,
+					"z": 181.0
+				}
+			},
+			{
+				"name": "steam",
+				"position": {
+					"x": 6020.0,
+					"y": 38.0,
+					"z": 258.0
+				}
+			},
+			{
+				"name": "steam",
+				"position": {
+					"x": 5826.0,
+					"y": 38.0,
+					"z": 173.0
+				}
+			},
+			{
+				"name": "steam",
+				"position": {
+					"x": 3276.0,
+					"y": 38.0,
+					"z": 179.0
+				}
+			},
+			{
+				"name": "steam",
+				"position": {
+					"x": 3537.0,
+					"y": 38.0,
+					"z": 172.0
+				}
+			}
+		],
+		"crate_alpha": [
+			{
+				"name": "crate_alpha",
+				"position": {
+					"x": 2063.0,
+					"y": 0.0,
+					"z": 221.0
+				}
+			}
+		],
+		"barrier": [
+			{
+				"name": "barrier",
+				"position": {
+					"x": 3316.0,
+					"y": 0.0,
+					"z": 241.0
+				},
+				"spawn": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "barrier",
+				"position": {
+					"x": 3621.0,
+					"y": 0.0,
+					"z": 232.0
+				},
+				"spawn": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"clothesline_01": [
+			{
+				"name": "clothesline_01",
+				"position": {
+					"x": 3892.0,
+					"y": 0.0,
+					"z": 161.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			},
+			{
+				"name": "clothesline_01",
+				"position": {
+					"x": 3378.0,
+					"y": 0.0,
+					"z": 152.0
+				},
+				"spawn": {},
+				"instance_death_script": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"clothesline_02": [
+			{
+				"name": "clothesline_02",
+				"position": {
+					"x": 4223.0,
+					"y": 0.0,
+					"z": 161.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"clothesline_03": [
+			{
+				"name": "clothesline_03",
+				"position": {
+					"x": 3866.0,
+					"y": 0.0,
+					"z": 133.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"clothesline_04": [
+			{
+				"name": "clothesline_04",
+				"position": {
+					"x": 4196.0,
+					"y": 0.0,
+					"z": 133.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"dumpster": [
+			{
+				"name": "dumpster",
+				"position": {
+					"x": 5094.0,
+					"y": 0.0,
+					"z": 181.0
+				},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		],
+		"crate_02": [
+			{
+				"name": "crate_02",
+				"position": {
+					"x": 879.0,
+					"y": 0.0,
+					"z": 180.0
+				},
+				"spawn": {
+					"override_spawn": true,
+					"coins": 2.0,
+					"food": 0.0
+				},
+				"instance_death_script": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				}
+			}
+		],
+		"pallet_1": [],
+		"crate_01": [
+			{
+				"name": "crate_01",
+				"position": {
+					"x": 3065,
+					"y": 0.0,
+					"z": 156
+				},
+				"spawn": {
+					"override_spawn": true,
+					"coins": 3.0,
+					"food": 0.0
+				},
+				"instance_death_script": {},
+				"event_subscription": {},
+				"spawner": {
+					"frequency": {}
+				},
+				"hflip": true
+			}
+		]
+	},
+	"prop_spawners": {
+		"bird": [
+			{
+				"show": false,
+				"frequency": {
+					"min": 0.5,
+					"max": 10.0
+				},
+				"range_x": {
+					"min": 0.0,
+					"max": 6720.0
+				},
+				"range_z": {
+					"min": 0.0,
+					"max": 10.0
+				}
+			}
+		],
+		"blowing_paper": [
+			{
+				"show": false,
+				"frequency": {
+					"min": 3.0,
+					"max": 10.0
+				},
+				"range_x": {
+					"min": 878.0,
+					"max": 6720.0
+				},
+				"range_z": {
+					"min": 163.0,
+					"max": 270.0
+				}
+			}
+		]
+	},
+	"foreground": {
+		"parallax": 0.2,
+		"sprites": [
+			{
+				"sprite": "backgrounds/foreground_episode_01_k",
+				"hflip": false,
+				"position": {
+					"x": 710.0,
+					"y": 270.0
+				}
+			},
+			{
+				"sprite": "backgrounds/foreground_episode_01_l",
+				"hflip": true,
+				"position": {
+					"x": 1383.0,
+					"y": 270.0
+				}
+			},
+			{
+				"sprite": "backgrounds/foreground_episode_03_c",
+				"hflip": true,
+				"position": {
+					"x": 3411.0,
+					"y": 270.0
+				}
+			},
+			{
+				"sprite": "backgrounds/foreground_episode_01_s",
+				"hflip": false,
+				"position": {
+					"x": 5571.0,
+					"y": 270.0
+				}
+			},
+			{
+				"sprite": "backgrounds/foreground_episode_01_l",
+				"hflip": false,
+				"position": {
+					"x": 5959.0,
+					"y": 270.0
+				}
+			}
+		]
+	},
+	"players": {},
+	"top_range": {},
+	"waypoints": {},
+	"scripts": [],
+	"respawns": {
+		"positions": [
+			{
+				"x": 176.0,
+				"y": 0.0,
+				"z": 229.0
+			},
+			{
+				"x": 335.0,
+				"y": 0.0,
+				"z": 228.0
+			},
+			{
+				"x": 458.0,
+				"y": 0.0,
+				"z": 232.0
+			},
+			{
+				"x": 537.0,
+				"y": 0.0,
+				"z": 232.0
+			},
+			{
+				"x": 619.0,
+				"y": 0.0,
+				"z": 229.0
+			},
+			{
+				"x": 730.0,
+				"y": 0.0,
+				"z": 222.0
+			},
+			{
+				"x": 841.0,
+				"y": 0.0,
+				"z": 235.0
+			},
+			{
+				"x": 931.0,
+				"y": 0.0,
+				"z": 241.0
+			},
+			{
+				"x": 1051.0,
+				"y": 0.0,
+				"z": 244.0
+			},
+			{
+				"x": 1120.0,
+				"y": 0.0,
+				"z": 191.0
+			},
+			{
+				"x": 1224.0,
+				"y": 0.0,
+				"z": 193.0
+			},
+			{
+				"x": 1321.0,
+				"y": 0.0,
+				"z": 192.0
+			},
+			{
+				"x": 1409.0,
+				"y": 0.0,
+				"z": 188.0
+			},
+			{
+				"x": 1492.0,
+				"y": 0.0,
+				"z": 189.0
+			},
+			{
+				"x": 1572.0,
+				"y": 0.0,
+				"z": 208.0
+			},
+			{
+				"x": 1659.0,
+				"y": 0.0,
+				"z": 217.0
+			},
+			{
+				"x": 1745.0,
+				"y": 0.0,
+				"z": 205.0
+			},
+			{
+				"x": 1838.0,
+				"y": 0.0,
+				"z": 181.0
+			},
+			{
+				"x": 1948.0,
+				"y": 0.0,
+				"z": 168.0
+			},
+			{
+				"x": 2042.0,
+				"y": 0.0,
+				"z": 146.0
+			},
+			{
+				"x": 2155.0,
+				"y": 0.0,
+				"z": 131.0
+			},
+			{
+				"x": 2245.0,
+				"y": 0.0,
+				"z": 127.0
+			},
+			{
+				"x": 2378.0,
+				"y": 0.0,
+				"z": 127.0
+			},
+			{
+				"x": 2442.0,
+				"y": 0.0,
+				"z": 161.0
+			},
+			{
+				"x": 2529.0,
+				"y": 0.0,
+				"z": 188.0
+			},
+			{
+				"x": 2624.0,
+				"y": 0.0,
+				"z": 221.0
+			},
+			{
+				"x": 2729.0,
+				"y": 0.0,
+				"z": 239.0
+			},
+			{
+				"x": 2855.0,
+				"y": 0.0,
+				"z": 233.0
+			},
+			{
+				"x": 2965.0,
+				"y": 0.0,
+				"z": 228.0
+			},
+			{
+				"x": 3070.0,
+				"y": 0.0,
+				"z": 224.0
+			},
+			{
+				"x": 3166.0,
+				"y": 0.0,
+				"z": 223.0
+			},
+			{
+				"x": 3262.0,
+				"y": 0.0,
+				"z": 220.0
+			},
+			{
+				"x": 3358.0,
+				"y": 0.0,
+				"z": 198.0
+			},
+			{
+				"x": 3441.0,
+				"y": 0.0,
+				"z": 195.0
+			},
+			{
+				"x": 3535.0,
+				"y": 0.0,
+				"z": 194.0
+			},
+			{
+				"x": 3646.0,
+				"y": 0.0,
+				"z": 193.0
+			},
+			{
+				"x": 3752.0,
+				"y": 0.0,
+				"z": 188.0
+			},
+			{
+				"x": 3855.0,
+				"y": 0.0,
+				"z": 190.0
+			},
+			{
+				"x": 3984.0,
+				"y": 0.0,
+				"z": 185.0
+			},
+			{
+				"x": 4111.0,
+				"y": 0.0,
+				"z": 183.0
+			},
+			{
+				"x": 4211.0,
+				"y": 0.0,
+				"z": 180.0
+			},
+			{
+				"x": 4309.0,
+				"y": 0.0,
+				"z": 181.0
+			},
+			{
+				"x": 4361.0,
+				"y": 0.0,
+				"z": 149.0
+			},
+			{
+				"x": 4483.0,
+				"y": 0.0,
+				"z": 148.0
+			},
+			{
+				"x": 4597.0,
+				"y": 0.0,
+				"z": 175.0
+			},
+			{
+				"x": 4697.0,
+				"y": 0.0,
+				"z": 197.0
+			},
+			{
+				"x": 4785.0,
+				"y": 0.0,
+				"z": 213.0
+			},
+			{
+				"x": 4881.0,
+				"y": 0.0,
+				"z": 212.0
+			},
+			{
+				"x": 5003.0,
+				"y": 0.0,
+				"z": 210.0
+			},
+			{
+				"x": 5117.0,
+				"y": 0.0,
+				"z": 217.0
+			},
+			{
+				"x": 5227.0,
+				"y": 0.0,
+				"z": 216.0
+			},
+			{
+				"x": 5318.0,
+				"y": 0.0,
+				"z": 203.0
+			},
+			{
+				"x": 5396.0,
+				"y": 0.0,
+				"z": 175.0
+			},
+			{
+				"x": 5532.0,
+				"y": 0.0,
+				"z": 174.0
+			},
+			{
+				"x": 5637.0,
+				"y": 0.0,
+				"z": 172.0
+			},
+			{
+				"x": 5736.0,
+				"y": 0.0,
+				"z": 182.0
+			},
+			{
+				"x": 5830.0,
+				"y": 0.0,
+				"z": 205.0
+			},
+			{
+				"x": 5925.0,
+				"y": 0.0,
+				"z": 205.0
+			},
+			{
+				"x": 6017.0,
+				"y": 0.0,
+				"z": 204.0
+			},
+			{
+				"x": 6078.0,
+				"y": 0.0,
+				"z": 246.0
+			},
+			{
+				"x": 6172.0,
+				"y": 0.0,
+				"z": 243.0
+			},
+			{
+				"x": 6255.0,
+				"y": 0.0,
+				"z": 240.0
+			},
+			{
+				"x": 6299.0,
+				"y": 0.0,
+				"z": 181.0
+			},
+			{
+				"x": 6380.0,
+				"y": 0.0,
+				"z": 180.0
+			},
+			{
+				"x": 6462.0,
+				"y": 0.0,
+				"z": 181.0
+			},
+			{
+				"x": 6544.0,
+				"y": 0.0,
+				"z": 181.0
+			},
+			{
+				"x": 6633.0,
+				"y": 0.0,
+				"z": 180.0
+			}
+		]
+	}
+}

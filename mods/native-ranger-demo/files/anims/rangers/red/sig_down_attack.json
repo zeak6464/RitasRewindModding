@@ -1,0 +1,173 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/downsmash_attack_01",
+			"duration": 6.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 5,
+					"region": {
+						"x": 125.0,
+						"y": 134.0,
+						"w": 11.0,
+						"h": 29.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/downsmash_attack_02",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 125.0,
+						"y": 134.0,
+						"w": 11.0,
+						"h": 29.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/downsmash_attack_03",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 125.0,
+						"y": 134.0,
+						"w": 11.0,
+						"h": 29.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/downsmash_attack_04",
+			"duration": 6.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 5,
+					"region": {
+						"x": 125.0,
+						"y": 134.0,
+						"w": 11.0,
+						"h": 29.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/downsmash_attack_05",
+			"duration": 4.0,
+			"tags": [
+				{
+					"name": "fall",
+					"start": 0.0,
+					"end": 0.0
+				}
+			],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 125.0,
+						"y": 175.0,
+						"w": 11.0,
+						"h": 23.0
+					}
+				},
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 125,
+						"y": 134,
+						"w": 11,
+						"h": 29
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/downsmash_attack_06",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 125.0,
+						"y": 175.0,
+						"w": 11.0,
+						"h": 23.0
+					}
+				},
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 125,
+						"y": 134,
+						"w": 11,
+						"h": 29
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_down_attack",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 28.0
+	}
+}

@@ -1,0 +1,146 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/combo_3_01",
+			"duration": 2.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 116.0,
+						"y": 126.0,
+						"w": 21.0,
+						"h": 63.0
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/combo_3_02",
+			"duration": 2.0,
+			"tags": [],
+			"anchors": [
+				{
+					"name": "charged",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"pixel": {
+						"x": 170.0,
+						"y": 159.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 107.0,
+						"y": 126.0,
+						"w": 21.0,
+						"h": 63.0
+					},
+					"name": "body",
+					"show": true
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 107.0,
+						"y": 151.0,
+						"w": 64.0,
+						"h": 12.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/combo_3_03",
+			"duration": 2.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 107.0,
+						"y": 126.0,
+						"w": 20.0,
+						"h": 58.0
+					},
+					"name": "body",
+					"show": true
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/combo_3_04",
+			"duration": 2.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 109.0,
+						"y": 128.0,
+						"w": 20.0,
+						"h": 58.0
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/combo_3_05",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 113.0,
+						"y": 127.0,
+						"w": 20.0,
+						"h": 58.0
+					},
+					"name": "body"
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_combo_3",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 12.0
+	}
+}

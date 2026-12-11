@@ -1,0 +1,61 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/pivot_01",
+			"duration": 3,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 113,
+						"y": 128,
+						"w": 20,
+						"h": 42
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/pivot_02",
+			"duration": 3,
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 113,
+						"y": 128,
+						"w": 20,
+						"h": 42
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_pivot",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 0.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 6
+	}
+}

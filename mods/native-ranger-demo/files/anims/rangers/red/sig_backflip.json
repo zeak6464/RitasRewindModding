@@ -1,0 +1,163 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/backflip_01",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 121,
+						"y": 127,
+						"w": 17,
+						"h": 53
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/backflip_02",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 121,
+						"y": 142,
+						"w": 17,
+						"h": 32
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/backflip_03",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 121,
+						"y": 127,
+						"w": 17,
+						"h": 53
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/backflip_04",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 121,
+						"y": 146,
+						"w": 17,
+						"h": 42
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/backflip_05",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 121,
+						"y": 141,
+						"w": 17,
+						"h": 31
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/backflip_06",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 121,
+						"y": 147,
+						"w": 17,
+						"h": 33
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/backflip_07",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 121,
+						"y": 144,
+						"w": 26,
+						"h": 34
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_backflip",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 28.0
+	}
+}

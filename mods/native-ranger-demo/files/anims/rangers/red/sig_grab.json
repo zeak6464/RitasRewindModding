@@ -1,0 +1,105 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/grab_01",
+			"duration": 3,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 120.0,
+						"y": 128.0,
+						"w": 17.0,
+						"h": 50.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/grab_02",
+			"duration": 3,
+			"tags": [],
+			"anchors": [
+				{
+					"start": 0,
+					"end": 2,
+					"pixel": {
+						"x": 163.0,
+						"y": 145.0
+					},
+					"name": "grab",
+					"show": true
+				}
+			],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 2,
+					"region": {
+						"x": 130.0,
+						"y": 133.0,
+						"w": 17.0,
+						"h": 50.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/grab_03",
+			"duration": 1.0,
+			"tags": [],
+			"anchors": [
+				{
+					"start": 0,
+					"end": 0,
+					"pixel": {
+						"x": 155.0,
+						"y": 141.0
+					},
+					"name": "grab",
+					"show": true
+				}
+			],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 0,
+					"region": {
+						"x": 130.0,
+						"y": 133.0,
+						"w": 17.0,
+						"h": 50.0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_grab",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 7
+	}
+}

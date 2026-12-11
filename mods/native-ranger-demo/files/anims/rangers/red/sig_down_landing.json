@@ -1,0 +1,123 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/downsmash_attack_07",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 125.0,
+						"y": 143.0,
+						"w": 11.0,
+						"h": 32.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/downsmash_attack_08",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 125.0,
+						"y": 143.0,
+						"w": 11.0,
+						"h": 32.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/downsmash_attack_09",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 125.0,
+						"y": 143.0,
+						"w": 11.0,
+						"h": 32.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/downsmash_attack_10",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 123.0,
+						"y": 144.0,
+						"w": 16.0,
+						"h": 29.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/downsmash_attack_11",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 123.0,
+						"y": 144.0,
+						"w": 16.0,
+						"h": 29.0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_down_landing",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 20.0
+	}
+}

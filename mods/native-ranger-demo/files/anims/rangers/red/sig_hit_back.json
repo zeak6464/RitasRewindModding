@@ -1,0 +1,83 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/hit_back_01",
+			"duration": 10.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0.0,
+					"end": 9.0,
+					"region": {
+						"x": 133.0,
+						"y": 145.0,
+						"w": 18.0,
+						"h": 33.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/hit_back_02",
+			"duration": 10.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0.0,
+					"end": 9.0,
+					"region": {
+						"x": 133.0,
+						"y": 145.0,
+						"w": 18.0,
+						"h": 33.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/hit_back_03",
+			"duration": 10.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0.0,
+					"end": 9.0,
+					"region": {
+						"x": 120.0,
+						"y": 130.0,
+						"w": 18.0,
+						"h": 33.0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_hit_back",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 30.0
+	}
+}

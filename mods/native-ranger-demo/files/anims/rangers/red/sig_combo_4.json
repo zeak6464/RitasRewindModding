@@ -1,0 +1,158 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/combo_4_01",
+			"duration": 4.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"start": 0,
+					"end": 3,
+					"region": {
+						"x": 126.0,
+						"y": 141.0,
+						"w": 20.0,
+						"h": 47.0
+					},
+					"name": "body",
+					"show": true
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/combo_4_02",
+			"duration": 2.0,
+			"tags": [],
+			"anchors": [
+				{
+					"name": "charged",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"pixel": {
+						"x": 212.0,
+						"y": 154.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 139.0,
+						"y": 141.0,
+						"w": 20.0,
+						"h": 47.0
+					},
+					"name": "body",
+					"show": true
+				},
+				{
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 139.0,
+						"y": 141.0,
+						"w": 75.0,
+						"h": 35.0
+					},
+					"name": "hit",
+					"show": true
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/combo_4_03",
+			"duration": 2.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 139.0,
+						"y": 141.0,
+						"w": 20.0,
+						"h": 47.0
+					},
+					"name": "body",
+					"show": true
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 138.0,
+						"y": 127.0,
+						"w": 50.0,
+						"h": 14.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/combo_4_04",
+			"duration": 2.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 140.0,
+						"y": 141.0,
+						"w": 20.0,
+						"h": 47.0
+					},
+					"name": "body"
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/combo_4_05",
+			"duration": 2.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"start": 0,
+					"end": 1,
+					"region": {
+						"x": 124.0,
+						"y": 138.0,
+						"w": 20.0,
+						"h": 47.0
+					},
+					"name": "body",
+					"show": true
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_combo_4",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 12.0
+	}
+}

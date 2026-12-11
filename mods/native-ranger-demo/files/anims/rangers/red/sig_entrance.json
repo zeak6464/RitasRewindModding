@@ -1,0 +1,35 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/entrance_03",
+			"duration": 8.0
+		},
+		{
+			"sprite": "rangers/signal/entrance_04",
+			"duration": 25
+		},
+		{
+			"sprite": "rangers/signal/entrance_05",
+			"duration": 6.0
+		}
+	],
+	"meta": {
+		"name": "sig_entrance",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 39
+	}
+}

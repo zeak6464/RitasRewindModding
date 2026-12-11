@@ -1,0 +1,183 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/run_01",
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"start": 0.0,
+					"end": 7.0,
+					"region": {
+						"x": 116,
+						"y": 130,
+						"w": 31,
+						"h": 55
+					},
+					"name": "body",
+					"show": true
+				}
+			],
+			"duration": 4.0
+		},
+		{
+			"sprite": "rangers/signal/run_02",
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0.0,
+					"end": 7.0,
+					"region": {
+						"x": 116,
+						"y": 130,
+						"w": 31,
+						"h": 55
+					},
+					"name": "body"
+				}
+			],
+			"duration": 4.0
+		},
+		{
+			"sprite": "rangers/signal/run_03",
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0.0,
+					"end": 7.0,
+					"region": {
+						"x": 116,
+						"y": 129,
+						"w": 31,
+						"h": 50
+					},
+					"name": "body"
+				}
+			],
+			"duration": 4.0
+		},
+		{
+			"sprite": "rangers/signal/run_04",
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0.0,
+					"end": 7.0,
+					"region": {
+						"x": 116,
+						"y": 130,
+						"w": 31,
+						"h": 55
+					},
+					"name": "body"
+				}
+			],
+			"duration": 4.0
+		},
+		{
+			"sprite": "rangers/signal/run_05",
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0.0,
+					"end": 7.0,
+					"region": {
+						"x": 116,
+						"y": 130,
+						"w": 31,
+						"h": 55
+					},
+					"name": "body"
+				}
+			],
+			"duration": 4.0
+		},
+		{
+			"sprite": "rangers/signal/run_06",
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0.0,
+					"end": 7.0,
+					"region": {
+						"x": 116,
+						"y": 130,
+						"w": 31,
+						"h": 55
+					},
+					"name": "body"
+				}
+			],
+			"duration": 4.0
+		},
+		{
+			"sprite": "rangers/signal/run_07",
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0.0,
+					"end": 7.0,
+					"region": {
+						"x": 116,
+						"y": 130,
+						"w": 31,
+						"h": 42
+					},
+					"name": "body"
+				}
+			],
+			"duration": 4.0
+		},
+		{
+			"sprite": "rangers/signal/run_08",
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"show": true,
+					"start": 0.0,
+					"end": 7.0,
+					"region": {
+						"x": 116,
+						"y": 130,
+						"w": 31,
+						"h": 55
+					},
+					"name": "body"
+				}
+			],
+			"duration": 4.0
+		}
+	],
+	"meta": {
+		"name": "sig_run",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 185.0
+		},
+		"total_frames": 32.0
+	}
+}

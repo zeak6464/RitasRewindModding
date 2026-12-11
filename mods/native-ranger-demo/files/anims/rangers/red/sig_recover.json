@@ -1,0 +1,43 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/getup_01",
+			"duration": 4.0
+		},
+		{
+			"sprite": "rangers/signal/getup_02",
+			"duration": 4.0
+		},
+		{
+			"sprite": "rangers/signal/getup_03",
+			"duration": 4.0
+		},
+		{
+			"sprite": "rangers/signal/getup_04",
+			"duration": 6.0
+		},
+		{
+			"sprite": "rangers/signal/getup_05",
+			"duration": 4.0
+		}
+	],
+	"meta": {
+		"name": "sig_recover",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 22.0
+	}
+}

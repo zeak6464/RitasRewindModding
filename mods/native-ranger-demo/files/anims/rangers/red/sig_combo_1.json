@@ -1,0 +1,112 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/combo_1_01",
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"start": 0,
+					"region": {
+						"x": 124.0,
+						"y": 126.0,
+						"w": 18.0,
+						"h": 60.0
+					},
+					"name": "body",
+					"show": true,
+					"end": 0
+				}
+			],
+			"duration": 1.0
+		},
+		{
+			"sprite": "rangers/signal/combo_1_02",
+			"tags": [],
+			"anchors": [
+				{
+					"name": "charged",
+					"show": true,
+					"start": 0,
+					"end": 1,
+					"pixel": {
+						"x": 176.0,
+						"y": 144.0
+					}
+				}
+			],
+			"regions": [
+				{
+					"start": 0,
+					"region": {
+						"x": 125.0,
+						"y": 132.0,
+						"w": 25.0,
+						"h": 56.0
+					},
+					"name": "body",
+					"show": true,
+					"end": 1
+				},
+				{
+					"start": 0,
+					"region": {
+						"x": 127.0,
+						"y": 138.0,
+						"w": 50.0,
+						"h": 24.0
+					},
+					"name": "hit",
+					"show": true,
+					"end": 1
+				}
+			],
+			"duration": 2.0
+		},
+		{
+			"sprite": "rangers/signal/combo_1_03",
+			"tags": [
+				{
+					"name": "hold",
+					"start": 0.0,
+					"end": 0.0
+				}
+			],
+			"anchors": [],
+			"regions": [
+				{
+					"start": 0,
+					"region": {
+						"x": 123.0,
+						"y": 132.0,
+						"w": 26.0,
+						"h": 56.0
+					},
+					"name": "body",
+					"show": true,
+					"end": 1
+				}
+			],
+			"duration": 2.0
+		}
+	],
+	"meta": {
+		"name": "sig_combo_1",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"fps": 60.0,
+		"total_frames": 5.0
+	}
+}

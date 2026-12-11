@@ -1,0 +1,123 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/knockdown_01",
+			"duration": 1.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0.0,
+					"end": 0.0,
+					"region": {
+						"x": 112,
+						"y": 145,
+						"w": 29,
+						"h": 22
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/knockdown_02",
+			"duration": 1.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0.0,
+					"end": 0.0,
+					"region": {
+						"x": 111,
+						"y": 157,
+						"w": 29,
+						"h": 22
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/knockdown_03",
+			"duration": 7.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0.0,
+					"end": 6.0,
+					"region": {
+						"x": 110,
+						"y": 165,
+						"w": 29,
+						"h": 22
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/knockdown_04",
+			"duration": 7.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0.0,
+					"end": 6.0,
+					"region": {
+						"x": 110,
+						"y": 165,
+						"w": 29,
+						"h": 22
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/knockdown_05",
+			"duration": 30.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0.0,
+					"end": 29.0,
+					"region": {
+						"x": 110,
+						"y": 172,
+						"w": 29,
+						"h": 22
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_knockdown",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 50.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 46.0
+	}
+}

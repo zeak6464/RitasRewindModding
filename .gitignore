@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+archive/
+diagnostics/
+playtest/
+stock-probe/
+build/
+dist/
+game-path.txt
+enabled-mods.json
+*.sprite
+*.pie
+*.strings

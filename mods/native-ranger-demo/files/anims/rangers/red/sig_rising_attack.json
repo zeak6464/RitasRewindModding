@@ -1,0 +1,167 @@
+{
+	"sprites": [
+		{
+			"sprite": "rangers/signal/jump_attack_01",
+			"duration": 6.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 5,
+					"region": {
+						"x": 146.0,
+						"y": 102.0,
+						"w": 32.0,
+						"h": 73.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/jump_attack_02",
+			"duration": 6.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 5,
+					"region": {
+						"x": 126.0,
+						"y": 127.0,
+						"w": 20.0,
+						"h": 35.0
+					}
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 5,
+					"region": {
+						"x": 145.0,
+						"y": 93.0,
+						"w": 20.0,
+						"h": 35.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/jump_attack_03",
+			"duration": 6.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 5,
+					"region": {
+						"x": 126.0,
+						"y": 130.0,
+						"w": 20.0,
+						"h": 35.0
+					}
+				},
+				{
+					"name": "hit",
+					"show": true,
+					"start": 0,
+					"end": 5,
+					"region": {
+						"x": 131.0,
+						"y": 95.0,
+						"w": 20.0,
+						"h": 35.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/jump_attack_04",
+			"duration": 6.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 5,
+					"region": {
+						"x": 126.0,
+						"y": 132.0,
+						"w": 20.0,
+						"h": 35.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/jump_attack_05",
+			"duration": 6.0,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 5,
+					"region": {
+						"x": 118.0,
+						"y": 127.0,
+						"w": 20.0,
+						"h": 35.0
+					}
+				}
+			]
+		},
+		{
+			"sprite": "rangers/signal/jump_attack_06",
+			"duration": 6,
+			"tags": [],
+			"anchors": [],
+			"regions": [
+				{
+					"name": "body",
+					"show": true,
+					"start": 0,
+					"end": 5,
+					"region": {
+						"x": 118,
+						"y": 127,
+						"w": 20,
+						"h": 35
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"name": "sig_rising_attack",
+		"app": "Bakesale Animation Keyframe Editor",
+		"version": 1.0,
+		"fps": 60.0,
+		"translate": {
+			"x": 0.0,
+			"y": 0.0
+		},
+		"preview_position": {
+			"x": 200.0,
+			"y": 0.0
+		},
+		"origin": {
+			"x": 127.0,
+			"y": 189.0
+		},
+		"total_frames": 36
+	}
+}
