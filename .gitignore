@@ -6,6 +6,7 @@ playtest/
 stock-probe/
 build/
 dist/
+*.spec
 game-path.txt
 enabled-mods.json
 *.sprite
